@@ -1,0 +1,26 @@
+name: xinchuang-basic-software-hardware-tender-radar
+display_name: "信创基础软硬件招投标商机雷达"
+display_name_en: "Xinchuang Basic Software & Hardware Tender Radar"
+short_description: "查询信创基础软硬件（国产CPU/芯片、操作系统、数据库、中间件、服务器、终端、存储）招采线索，区分品类、核验原文。"
+description: "查询以信创基础软硬件（国产CPU与芯片、操作系统、数据库、中间件、服务器、终端整机与外设、存储）为标的的招标公告、中标结果、采购意向与变更澄清。按类别、地区、时间、金额、采购人和企业筛选，输出清单与核验状态；默认全国近30天第1页，分析默认近6个月采样。区分CPU芯片、操作系统、数据库、中间件、服务器终端与存储外设六类形态；基础软件、硬件、信创仅作背景提及时标「同词跨域命中」。型号、架构、适配与资质以公告原文为准，不预设品牌，不评价优劣，不代为选型投标。排除信创改造工程、应用迁移适配服务、信创安全产品、普通信息化升级、云资源与通用办公软件。"
+default_prompt: "请使用 $xinchuang-basic-software-hardware-tender-radar 技能，帮我查询信创基础软硬件（国产CPU/芯片、操作系统、数据库、中间件、服务器、终端、存储）相关的招投标与采购意向线索，按品类区分并核验公告原文。"
+examples_zh:
+  - "查全国近30天信创基础软硬件采购公告，先看第1页。"
+  - "查广东信创项目，区分国产CPU、操作系统、数据库、中间件和服务器终端。"
+  - "分析近6个月信创基础软硬件招投标的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide Xinchuang foundational software and hardware procurement notices from the past 30 days, starting with page one."
+  - "Find Guangdong Xinchuang projects, distinguishing domestic CPU, OS, database, middleware and servers."
+  - "Analyze the regional distribution of Xinchuang foundational software and hardware tenders over six months, stating sample limits."
+interface:
+  type: retrieval
+  category: tender
+  data_source: "世舶招投标数据 API"
+  display_name: "信创基础软硬件招投标商机雷达"
+  default_prompt: "请使用 $xinchuang-basic-software-hardware-tender-radar 技能，帮我查询信创基础软硬件（国产CPU/芯片、操作系统、数据库、中间件、服务器、终端、存储）相关的招投标与采购意向线索，按品类区分并核验公告原文。"
+  supports:
+    - tender_search
+    - award_search
+    - intent_search
+    - change_search
+    - analysis
